@@ -1,0 +1,10 @@
+{
+  "name": "gemin-proxy",
+  "version": "1.0.0",
+  "main": "gemini-server.js",
+  "dependencies": {
+    "express": "^4.19.2",
+    "node-fetch": "^3.3.2"
+  },
+  "scripts": { "start": "node gemini-server.js" }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "meeting-agent",
+  "version": "1.0.0",
+  "main": "meeting-agent.js",
+  "dependencies": {
+    "express": "^4.19.2",
+    "node-fetch": "^3.3.2"
+  },
+  "scripts": { "start": "node meeting-agent.js" }
+}
